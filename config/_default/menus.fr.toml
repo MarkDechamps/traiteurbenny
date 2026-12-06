@@ -1,20 +1,30 @@
-################### French Navigation ########################
 [[main]]
 name = "À propos"
 url = "#about"
 weight = 1
 
 [[main]]
-name = "Formules"
+name = "Ce que nous faisons"
 url = "#services"
 weight = 2
 
 [[main]]
-name = "Galerie"
-url = "#portfolio"
+name = "Formules"
+url = "#pricing"
 weight = 3
+
+[[main]]
+name = "Pratique"
+url = "#practical"
+weight = 4
+
+[[main]]
+name = "Plats"
+url = "#portfolio"
+weight = 5
 
 [[main]]
 name = "Contact"
 url = "#contact"
-weight = 4
+weight = 6
+

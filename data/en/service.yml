@@ -1,20 +1,8 @@
-################################# Service #################################
 service:
   enable : true
-  title : Our Packages
+  title : What we do
   service_item :
-    - name : The Pulled Pork Roll
-      icon : ti-cup
-      content : "Juicy Pulled Pork in a soft bun with homemade coleslaw. Perfect for festivals, markets and corporate lunches."
-
-    - name : Tailor-Made Catering
-      icon : ti-truck
-      content : "We put together a personal offer based on your guest count, location and desired menu. Request a quote."
-
-    - name : The Full Experience
-      icon : ti-star
-      content : "Fully taken care of: smoker trailer, crew, plates and cutlery. You enjoy, we handle the rest."
-
-    - name : Brisket & Ribs
-      icon : ti-fire
-      content : "Our signature Beef Brisket and St. Louis Ribs — smoked for hours over oak and cherry wood to perfection."
+    - {name: "Low & slow BBQ", icon: ti-fire, content: "Impressive BBQ from our wood-fired smoker, served with passion, quality and craftsmanship."}
+    - {name: "Buffet or walking dinner", icon: ti-layout-list-thumb, content: "Choose the style and we take care of the experience."}
+    - {name: "Tailor-made menu", icon: ti-settings, content: "Want something different? We gladly think along and put together a menu that fits your day perfectly."}
+    - {name: "Events", icon: ti-calendar, content: "School party, hockey club, communion, family party or private event. Catering on request for flea markets, village fairs, ..."}

@@ -1,55 +1,88 @@
 /* ============================================================
-   Traiteur Benny — Brand Override
-   Primary accent: BBQ Orange #e64a19 (replaces theme #57cbcc)
+   Eldrs — brand overrides on top of the theme stylesheet.
+   Palette taken from the logo: rusted steel (brown) + fire (orange).
    ============================================================ */
+:root {
+  --fire: #c93f12;        /* buttons: white text passes AA large/bold */
+  --fire-dark: #a8330d;
+  --ember: #ff8a65;       /* accents on dark backgrounds, 5.5:1 */
+  --steel-900: #1d1714;
+  --steel-800: #241c18;
+  --steel-700: #2d231e;
+  --text: #cdbfb6;        /* body text on steel, > 8:1 */
+}
 
-/* Buttons */
-.btn-main, .btn-main-sm {
-  background: #e64a19;
-  border-color: #e64a19;
+/* Surfaces */
+html, body { background-color: var(--steel-700); color: var(--text); }
+.bg-one { background-color: var(--steel-700); }
+.section-bg, footer#footer { background: var(--steel-800); }
+.bg-dark, .navigation, .navbar { background-color: var(--steel-900); }
+p, li { color: var(--text); }
+
+/* Accent colour: replaces theme teal #57cbcc */
+a:hover, a:focus,
+.title h2 span,
+.color,
+.navbar-dark .navbar-nav .active > .nav-link,
+.navbar-dark .navbar-nav .nav-link.active,
+.navbar-dark .navbar-nav .nav-link:hover,
+.about-2 .content-block .media i,
+.price-title h3,
+.price-title .value,
+.service-icon i,
+.about .block .icon-box i,
+.post-meta a,
+.header-bradcrumb a:hover,
+.hero-area .block .video-button {
+  color: var(--ember);
+}
+::selection { background: var(--fire); }
+
+/* Buttons and filled accents */
+.btn-main, .btn-main-sm, #contact-submit,
+.portfolio-block .caption .search-icon,
+.social-icon ul li a:hover,
+#scrollUp:hover,
+.btn-transparent:hover, .btn-transparent:focus {
+  background: var(--fire);
+  background-color: var(--fire);
+  border-color: var(--fire);
   color: #fff;
 }
-.btn-main:hover, .btn-main-sm:hover {
-  background: #bf3d14;
-  border-color: #bf3d14;
+.btn-main:hover, .btn-main-sm:hover, #contact-submit:hover { background: var(--fire-dark); border-color: var(--fire-dark); }
+.btn-transparent { border-color: rgba(255,255,255,.45); color: #fff; }
+
+/* Borders / active states */
+.about .block:hover { border-bottom-color: var(--fire); }
+.portfolio-filter .btn.active { border-color: var(--fire); }
+.form-meghna input:hover, .form-meghna textarea:hover,
+.form-control-meghna .form-control:focus { border-color: var(--fire); }
+.border-meghna { border-top-color: var(--fire); width: 60px; margin-left: auto; margin-right: auto; opacity: .9; }
+
+/* Call to action: light text over a clearly darkened photo */
+.call-to-action { background-attachment: scroll; }
+.call-to-action.overly:before { background: rgba(20, 12, 8, .68); }
+.call-to-action .container { position: relative; z-index: 1; }
+.call-to-action h2 { color: #fff; }
+.call-to-action p { color: #f0e6df; }
+
+/* Keep keyboard focus visible */
+a:focus-visible, .btn:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--ember); outline-offset: 2px;
+}
+
+/* Hero: second button + readable headline on small screens */
+.hero-area .block h1 { font-size: clamp(2rem, 7vw, 4.5rem); text-transform: none; }
+.hero-area .block .btn + .btn { margin-left: 12px; }
+@media (max-width: 575px) { .hero-area .block .btn + .btn { margin: 12px 0 0; } }
+
+/* Pricing: fixed-cost notice right below the grid */
+.pricing-note {
+  margin: 30px auto 0; max-width: 820px; padding: 18px 24px; text-align: center;
+  border: 1px solid var(--fire); border-left-width: 6px; background: rgba(201, 63, 18, .12);
   color: #fff;
 }
-
-/* Section headings underline / border accents */
-.section-title h2::after,
-.title-border::after {
-  background: #e64a19;
-}
-
-/* Links and icon accents */
-a:hover,
-.nav-link:hover,
-.service-icon,
-.ti,
-.color {
-  color: #e64a19;
-}
-
-/* Navigation active state */
-.navbar-nav .active > .nav-link,
-.navbar-nav .nav-link.active {
-  color: #e64a19;
-}
-
-/* Background color blocks */
-.bg-primary,
-.cta-area,
-.counter-stat {
-  background: #e64a19 !important;
-}
-
-/* Border highlights */
-.portfolio-item:hover,
-.service-item:hover {
-  border-color: #e64a19;
-}
-
-/* Preloader / spinner */
-.preloader .spinner {
-  border-top-color: #e64a19;
-}
+.pricing-note strong { color: var(--ember); }
+.pricing-note a { color: var(--ember); text-decoration: underline; }
+.pricing .price-item .btn { margin-top: 10px; }
+.pricing h3.pricing-group { width: 100%; text-align: center; margin: 30px 0 10px; color: var(--ember); }

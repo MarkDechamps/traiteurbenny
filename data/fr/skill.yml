@@ -1,6 +1,6 @@
 ################################# Skill ##################################
 skill:
-  enable : true
+  enable : false
   title : "Nos Compétences"
   subtitle : "Nous sommes spécialisés dans le Low & Slow BBQ et les services de catering professionnels."
   content : "Chez Traiteur Benny, tout tourne autour de la qualité, de la patience et de la passion. De la sélection des meilleures pièces à la perfection de la session de fumage — nous mettons notre expertise au service d''une expérience BBQ inoubliable."

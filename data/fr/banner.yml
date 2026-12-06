@@ -1,12 +1,14 @@
-############################### Banner ################################
 banner:
   enable : true
-  bg_image_webp : "images/backgrounds/hero-smoker.webp"
-  bg_image : "images/backgrounds/hero-smoker.jpg"
+  bg_image_webp : "images/gallery/big_boss.jpg"
+  bg_image : "images/gallery/big_boss.jpg"
   icon : ""
-  title : "Traiteur Benny - BBQ Authentique & Fumoir"
-  content : "Pulled Pork authentique & BBQ Low and Slow sur place. Notre remorque fumoir apporte la saveur directement à votre événement."
+  title : "Eldrs — BBQ & Traiteur au feu et à la fumée"
+  content : "Un impressionnant BBQ low & slow préparé dans notre fumoir au feu de bois, servi avec passion, qualité et savoir-faire."
   button:
     enable : true
     label : "Découvrez nos formules"
-    link : "#services"
+    link : "#pricing"
+  button2:
+    label : "Demander un devis"
+    link : "#contact"

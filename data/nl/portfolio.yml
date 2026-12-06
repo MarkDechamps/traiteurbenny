@@ -1,76 +1,24 @@
-#################################### portfolio ###############################
 portfolio:
   enable : true
-  title : "Onze Realisaties"
+  title : "Onze Gerechten"
   portfolio_item :
-    # portfolio item loop
-    - name : "Pulled Pork Festival"
-      image : images/portfolio/portfolio-1.jpg
-      image_webp : images/portfolio/portfolio-1.webp
-      categories : ["bbq", "events"]
-      content : "Een dag vol trage rook en perfecte pulled pork voor honderden festivalgangers."
-      link : ""
-
-    # portfolio item loop
-    - name : "Bedrijfsevenement"
-      image : images/portfolio/portfolio-2.jpg
-      image_webp : images/portfolio/portfolio-2.webp
-      categories : ["catering", "events"]
-      content : "Professionele BBQ-catering voor een groot bedrijfsevenement met 300 gasten."
-      link : ""
-
-    # portfolio item loop
-    - name : "Wedding Catering"
-      image : images/portfolio/portfolio-3.jpg
-      image_webp : images/portfolio/portfolio-3.webp
-      categories : ["catering"]
-      content : "Onvergetelijke BBQ op het huwelijksfeest — smoker trailer als blikvanger."
-      link : ""
-
-    # portfolio item loop
-    - name : "Brisket Dag"
-      image : images/portfolio/portfolio-4.jpg
-      image_webp : images/portfolio/portfolio-4.webp
-      categories : ["bbq", "smoker"]
-      content : "Traditionele Texas-style brisket, 14 uur gerookt tot perfecte malsheid."
-      link : ""
-
-    # portfolio item loop
-    - name : "Ribs & Beer Event"
-      image : images/portfolio/portfolio-5.jpg
-      image_webp : images/portfolio/portfolio-5.webp
-      categories : ["bbq", "events"]
-      content : "Spare ribs gecombineerd met lokale craft bieren — een onvergetelijke avond."
-      link : ""
-
-    # portfolio item loop
-    - name : "BBQ op Locatie"
-      image : images/portfolio/portfolio-6.jpg
-      image_webp : images/portfolio/portfolio-6.webp
-      categories : ["catering", "smoker"]
-      content : "Wij rijden met de smoker trailer naar uw locatie voor een unieke BBQ-beleving."
-      link : ""
-
-    # portfolio item loop
-    - name : "Smoker Trailer"
-      image : images/portfolio/portfolio-7.jpg
-      image_webp : images/portfolio/portfolio-7.webp
-      categories : ["smoker"]
-      content : "Onze professionele smoker trailer — het hart van elke BBQ-catering."
-      link : ""
-
-    # portfolio item loop
-    - name : "Street Food Market"
-      image : images/portfolio/portfolio-8.jpg
-      image_webp : images/portfolio/portfolio-8.webp
-      categories : ["bbq", "events"]
-      content : "Traiteur Benny op de street food markt met een breed BBQ-aanbod."
-      link : ""
-
-    # portfolio item loop
-    - name : "Private Party"
-      image : images/portfolio/portfolio-2.jpg
-      image_webp : images/portfolio/portfolio-2.webp
-      categories : ["catering", "events"]
-      content : "Privéfeest met een exclusief BBQ-menu samengesteld op maat van de gast."
-      link : ""
+    - {name: "Cowboy steak", image: images/gallery/big_boss.jpg, image_webp: images/gallery/big_boss.jpg, categories: ["vlees"], content: "Rechtstreeks van het vuur.", link: ""}
+    - {name: "Gerookt vlees", image: images/gallery/steakbbq.jpg, image_webp: images/gallery/steakbbq.jpg, categories: ["vlees"], content: "Langzaam gegaard op de smoker.", link: ""}
+    - {name: "Pulled pork", image: images/gallery/pulled_pork.jpg, image_webp: images/gallery/pulled_pork.jpg, categories: ["vlees"], content: "Zacht en vol rooksmaak.", link: ""}
+    - {name: "Vlees met tijm", image: images/gallery/vlees_thijm.jpg, image_webp: images/gallery/vlees_thijm.jpg, categories: ["vlees"], content: "", link: ""}
+    - {name: "Vlees met tijm", image: images/gallery/vlees_thijm2.jpg, image_webp: images/gallery/vlees_thijm2.jpg, categories: ["vlees"], content: "", link: ""}
+    - {name: "Vlees met tijm", image: images/gallery/vlees_thijm3.jpg, image_webp: images/gallery/vlees_thijm3.jpg, categories: ["vlees"], content: "", link: ""}
+    - {name: "Vlees met tijm", image: images/gallery/vlees_thijm4.jpg, image_webp: images/gallery/vlees_thijm4.jpg, categories: ["vlees"], content: "", link: ""}
+    - {name: "Vlees", image: images/gallery/meat.jpg, image_webp: images/gallery/meat.jpg, categories: ["vlees"], content: "", link: ""}
+    - {name: "Spek", image: images/gallery/spek.jpg, image_webp: images/gallery/spek.jpg, categories: ["vlees"], content: "", link: ""}
+    - {name: "Spek", image: images/gallery/spek2.jpg, image_webp: images/gallery/spek2.jpg, categories: ["vlees"], content: "", link: ""}
+    - {name: "Gerookte zalm", image: images/gallery/zalm.jpg, image_webp: images/gallery/zalm.jpg, categories: ["zalm"], content: "", link: ""}
+    - {name: "Gerookte zalm", image: images/gallery/zalm_closeup.jpg, image_webp: images/gallery/zalm_closeup.jpg, categories: ["zalm"], content: "", link: ""}
+    - {name: "Zalmplateau", image: images/gallery/zalm_plateau.jpg, image_webp: images/gallery/zalm_plateau.jpg, categories: ["zalm"], content: "", link: ""}
+    - {name: "Zalmplateau", image: images/gallery/zalm_plateau_close.jpg, image_webp: images/gallery/zalm_plateau_close.jpg, categories: ["zalm"], content: "", link: ""}
+    - {name: "Zalm marineren", image: images/gallery/zalm_zout_marineren.jpg, image_webp: images/gallery/zalm_zout_marineren.jpg, categories: ["zalm"], content: "", link: ""}
+    - {name: "Hapje", image: images/gallery/hapje.jpg, image_webp: images/gallery/hapje.jpg, categories: ["hapjes"], content: "", link: ""}
+    - {name: "Spekhapje", image: images/gallery/spek_hapje.jpg, image_webp: images/gallery/spek_hapje.jpg, categories: ["hapjes"], content: "", link: ""}
+    - {name: "Pepersaus", image: images/gallery/pepper.jpg, image_webp: images/gallery/pepper.jpg, categories: ["sauzen"], content: "", link: ""}
+    - {name: "Saus", image: images/gallery/saus.jpg, image_webp: images/gallery/saus.jpg, categories: ["sauzen"], content: "", link: ""}
+    - {name: "Saus", image: images/gallery/saus2.jpg, image_webp: images/gallery/saus2.jpg, categories: ["sauzen"], content: "", link: ""}

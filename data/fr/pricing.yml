@@ -1,15 +1,38 @@
-##################################### pricing ##############################
 pricing:
-  enable : false
+  enable : true
   title : "Nos Formules"
+  quote_label : "Demander un devis"
+  note : "Chaque BBQ comporte un **coût fixe de 500 €** (mise en route du fumoir + heures du chef), plus **0,90 € par km** de déplacement. Personnel supplémentaire : 35 € par personne dès 20 personnes. [Plus de détails](#practical)"
   pricing_table :
-    # pricing table loop
-    - name : "Sur Demande"
-      price : ""
-      unit : ""
-      services:
-        - Devis personnalisé
-        - Contactez-nous pour plus d''informations
-      button:
-        label : "Contactez-Nous"
-        link : "#contact"
+    - name : "Welcome bites"
+      price : "15 €"
+      unit : "par personne"
+      services: ["À l'apéritif", "Charcuteries espagnoles et italiennes", "Sauces à tremper, petits pains et crackers", "Servi en sharing"]
+    - name : "Apero experience"
+      price : "3 – 6 €"
+      unit : "pièce"
+      services: ["Bouchées plus exclusives et adaptées", "Sur demande"]
+    - name : "Party and friends"
+      price : "6 €"
+      unit : "pièce"
+      services: ["Pour soirées, anniversaires, mariages, ...", "Smash burger ou burger pulled pork à la main"]
+    - name : "Easy"
+      price : "dès 40 €"
+      unit : "par personne"
+      services: ["Buffet, de 20 à 50 personnes ou plus", "Au moins 3 pièces de viande, tranchées à la minute au fumoir", "Buffet de crudités", "Salade de pommes de terre, pain et sauces", "Sauce champignons, poivre et béarnaise"]
+    - name : "Culinary bites"
+      price : "dès 30 €"
+      unit : "par personne"
+      services: ["Walking dinner dès 20 personnes", "Petites et grandes bouchées apportées par notre service", "Composez votre menu idéal"]
+    - name : "Sweet"
+      price : "14,50 €"
+      unit : "par personne"
+      services: ["Buffet de desserts"]
+    - name : "Say cheese"
+      price : "13 €"
+      unit : "par personne"
+      services: ["Buffet de fromages avec pain et confiture"]
+    - name : "Sweet corner"
+      price : "7 €"
+      unit : "par personne"
+      services: ["Une douce conclusion"]

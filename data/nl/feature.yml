@@ -1,27 +1,22 @@
-############################# feature ###################################
 feature:
   enable : true
-  image : images/about/about-business-man.jpg
-  image_webp : images/about/about-business-man.webp
-  title : "Traiteur Benny — Uw BBQ Specialist"
-  content : "Wij brengen de authentieke Low & Slow BBQ-beleving rechtstreeks naar uw evenement. Met onze smoker trailer verzorgen wij onvergetelijke cateringmomenten voor kleine en grote groepen."
+  image : images/gallery/pulled_pork.jpg
+  image_webp : images/gallery/pulled_pork.jpg
+  title : "Welkom bij Eldrs!"
+  content : "Wij zijn **Lindsey Pynnebrouck** en **Benny Dechamps**. Samen hebben we meer dan 25 jaar ervaring in de horeca: Benny in brasseries, feestzalen en sterrenrestaurants, Lindsey jarenlang in een betere feestzaal. Nu brengen we onze kennis, ervaring en passie samen in ons eigen verhaal: een concept waarbij we dichter bij de mensen staan en waar gezelligheid, smaak en genieten centraal staan. *Wij zorgen voor het vuur, jullie voor het gezelschap!*"
   feature_item :
-      # feature item loop
-    - title : "Low & Slow Gerookt"
-      icon : ti-time # themify icon pack : https://themify.me/themify-icons
-      content : "Ons vlees wordt urenlang gerookt op lage temperatuur voor een perfecte, sappige smaak."
+    - title : "Houtgestookte smoker"
+      icon : ti-fire
+      content : "Authentieke smaken en kwaliteit, met de tijd die het vlees nodig heeft."
 
-      # feature item loop
-    - title : "Smoker Trailer op Locatie"
-      icon : ti-car # themify icon pack : https://themify.me/themify-icons
-      content : "Wij komen met onze professionele smoker trailer naar uw locatie, waar dan ook in België."
+    - title : "Vanaf 10 personen"
+      icon : ti-user
+      content : "Van kleine gezelschappen tot feesten voor 50 personen en meer."
 
-      # feature item loop
-    - title : "Ambachtelijke Kwaliteit"
-      icon : ti-crown # themify icon pack : https://themify.me/themify-icons
-      content : "Enkel de beste ingrediënten, zorgvuldig bereid met passie voor echte BBQ-traditie."
+    - title : "Voor elk feest"
+      icon : ti-gift
+      content : "Schoolfeest, hockeyclub, communie, familiefeest of privé-evenement."
 
-      # feature item loop
-    - title : "Catering op Maat"
-      icon : ti-settings # themify icon pack : https://themify.me/themify-icons
-      content : "Van intieme feestjes tot grote bedrijfsevenementen — wij stellen het menu af op uw wensen."
+    - title : "Op maat"
+      icon : ti-settings
+      content : "We bekijken samen wat het beste bij jullie wensen past."

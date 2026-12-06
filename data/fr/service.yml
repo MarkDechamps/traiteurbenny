@@ -1,20 +1,8 @@
-################################# Service #################################
 service:
   enable : true
-  title : Nos Formules
+  title : Ce que nous faisons
   service_item :
-    - name : Le Sandwich Pulled Pork
-      icon : ti-cup
-      content : "Pulled Pork juteux dans un pain moelleux avec coleslaw maison. Idéal pour les festivals, marchés et déjeuners d''entreprise."
-
-    - name : "Catering Sur Mesure"
-      icon : ti-truck
-      content : "Nous établissons une offre personnalisée en fonction de votre nombre d''invités, de votre lieu et du menu souhaité. Demandez un devis."
-
-    - name : "L''Expérience Totale"
-      icon : ti-star
-      content : "Tout inclus : remorque fumoir, équipe, assiettes et couverts. Vous profitez, nous nous occupons du reste."
-
-    - name : Brisket & Ribs
-      icon : ti-fire
-      content : "Brisket de boeuf et St. Louis Ribs — fumés pendant des heures sur bois de chêne et de cerisier jusqu''à la perfection."
+    - {name: "BBQ low & slow", icon: ti-fire, content: "Un BBQ impressionnant préparé au fumoir à bois, servi avec passion, qualité et savoir-faire."}
+    - {name: "Buffet ou walking dinner", icon: ti-layout-list-thumb, content: "Choisissez le style, nous nous occupons de l'expérience."}
+    - {name: "Menu sur mesure", icon: ti-settings, content: "Envie d'autre chose ? Nous réfléchissons avec vous et composons un menu parfaitement adapté à votre journée."}
+    - {name: "Événements", icon: ti-calendar, content: "Fête d'école, club de hockey, communion, fête de famille ou événement privé. Traiteur sur demande pour brocantes, fêtes de village, ..."}

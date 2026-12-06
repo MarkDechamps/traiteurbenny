@@ -1,0 +1,17 @@
+practical:
+  enable : true
+  title : "Practical"
+  video : "videos/bbq_fire_burning.mp4"
+  costs_title : "Our fixed costs (unfortunately)"
+  costs :
+    - "Arrival and start-up of the smoker, plus the chef's hours: **€500**"
+    - "Extra staff if needed, from 20 people: **€35 per person**"
+    - "Transport: **€0.90 per km**, departing from Klerken"
+  needs_title : "What do you need to provide?"
+  needs_intro : "Our authentic smoker is an essential part of our BBQ experience and an eye-catcher for your guests. We do need some space:"
+  needs :
+    - "The smoker is 5 m long and 2.5 m wide"
+    - "A driveway 3 m wide and 3 m high"
+    - "A power socket"
+  we_do_title : "We take care of"
+  we_do : "With a smoker everything goes a little slower, which benefits the flavour of the meat. Count on about 2.5 hours of start-up before guests arrive, and about an hour to clean up."

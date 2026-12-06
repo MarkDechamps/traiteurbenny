@@ -1,76 +1,24 @@
-#################################### portfolio ###############################
 portfolio:
   enable : true
-  title : "Our Work"
+  title : "Our Dishes"
   portfolio_item :
-    # portfolio item loop
-    - name : "Pulled Pork Festival"
-      image : images/portfolio/portfolio-1.jpg
-      image_webp : images/portfolio/portfolio-1.webp
-      categories : ["bbq", "events"]
-      content : "A day of slow smoke and perfect pulled pork for hundreds of festival-goers."
-      link : ""
-
-    # portfolio item loop
-    - name : "Corporate Event"
-      image : images/portfolio/portfolio-2.jpg
-      image_webp : images/portfolio/portfolio-2.webp
-      categories : ["catering", "events"]
-      content : "Professional BBQ catering for a large corporate event with 300 guests."
-      link : ""
-
-    # portfolio item loop
-    - name : "Wedding Catering"
-      image : images/portfolio/portfolio-3.jpg
-      image_webp : images/portfolio/portfolio-3.webp
-      categories : ["catering"]
-      content : "Unforgettable BBQ at the wedding reception — smoker trailer as the centrepiece."
-      link : ""
-
-    # portfolio item loop
-    - name : "Brisket Day"
-      image : images/portfolio/portfolio-4.jpg
-      image_webp : images/portfolio/portfolio-4.webp
-      categories : ["bbq", "smoker"]
-      content : "Traditional Texas-style brisket, smoked for 14 hours to perfect tenderness."
-      link : ""
-
-    # portfolio item loop
-    - name : "Ribs & Beer Event"
-      image : images/portfolio/portfolio-5.jpg
-      image_webp : images/portfolio/portfolio-5.webp
-      categories : ["bbq", "events"]
-      content : "Spare ribs paired with local craft beers — an unforgettable evening."
-      link : ""
-
-    # portfolio item loop
-    - name : "BBQ On Location"
-      image : images/portfolio/portfolio-6.jpg
-      image_webp : images/portfolio/portfolio-6.webp
-      categories : ["catering", "smoker"]
-      content : "We drive the smoker trailer to your location for a unique BBQ experience."
-      link : ""
-
-    # portfolio item loop
-    - name : "Smoker Trailer"
-      image : images/portfolio/portfolio-7.jpg
-      image_webp : images/portfolio/portfolio-7.webp
-      categories : ["smoker"]
-      content : "Our professional smoker trailer — the heart of every BBQ catering event."
-      link : ""
-
-    # portfolio item loop
-    - name : "Street Food Market"
-      image : images/portfolio/portfolio-8.jpg
-      image_webp : images/portfolio/portfolio-8.webp
-      categories : ["bbq", "events"]
-      content : "Catering Benny at the street food market with a wide BBQ offering."
-      link : ""
-
-    # portfolio item loop
-    - name : "Private Party"
-      image : images/portfolio/portfolio-2.jpg
-      image_webp : images/portfolio/portfolio-2.webp
-      categories : ["catering", "events"]
-      content : "Private party with an exclusive BBQ menu tailored to the guest."
-      link : ""
+    - {name: "Cowboy steak", image: images/gallery/big_boss.jpg, image_webp: images/gallery/big_boss.jpg, categories: ["meat"], content: "Straight from the fire.", link: ""}
+    - {name: "Smoked meat", image: images/gallery/steakbbq.jpg, image_webp: images/gallery/steakbbq.jpg, categories: ["meat"], content: "Slow cooked on the smoker.", link: ""}
+    - {name: "Pulled pork", image: images/gallery/pulled_pork.jpg, image_webp: images/gallery/pulled_pork.jpg, categories: ["meat"], content: "Tender and full of smoky flavour.", link: ""}
+    - {name: "Meat with thyme", image: images/gallery/vlees_thijm.jpg, image_webp: images/gallery/vlees_thijm.jpg, categories: ["meat"], content: "", link: ""}
+    - {name: "Meat with thyme", image: images/gallery/vlees_thijm2.jpg, image_webp: images/gallery/vlees_thijm2.jpg, categories: ["meat"], content: "", link: ""}
+    - {name: "Meat with thyme", image: images/gallery/vlees_thijm3.jpg, image_webp: images/gallery/vlees_thijm3.jpg, categories: ["meat"], content: "", link: ""}
+    - {name: "Meat with thyme", image: images/gallery/vlees_thijm4.jpg, image_webp: images/gallery/vlees_thijm4.jpg, categories: ["meat"], content: "", link: ""}
+    - {name: "Meat", image: images/gallery/meat.jpg, image_webp: images/gallery/meat.jpg, categories: ["meat"], content: "", link: ""}
+    - {name: "Bacon", image: images/gallery/spek.jpg, image_webp: images/gallery/spek.jpg, categories: ["meat"], content: "", link: ""}
+    - {name: "Bacon", image: images/gallery/spek2.jpg, image_webp: images/gallery/spek2.jpg, categories: ["meat"], content: "", link: ""}
+    - {name: "Smoked salmon", image: images/gallery/zalm.jpg, image_webp: images/gallery/zalm.jpg, categories: ["salmon"], content: "", link: ""}
+    - {name: "Smoked salmon", image: images/gallery/zalm_closeup.jpg, image_webp: images/gallery/zalm_closeup.jpg, categories: ["salmon"], content: "", link: ""}
+    - {name: "Salmon platter", image: images/gallery/zalm_plateau.jpg, image_webp: images/gallery/zalm_plateau.jpg, categories: ["salmon"], content: "", link: ""}
+    - {name: "Salmon platter", image: images/gallery/zalm_plateau_close.jpg, image_webp: images/gallery/zalm_plateau_close.jpg, categories: ["salmon"], content: "", link: ""}
+    - {name: "Curing salmon", image: images/gallery/zalm_zout_marineren.jpg, image_webp: images/gallery/zalm_zout_marineren.jpg, categories: ["salmon"], content: "", link: ""}
+    - {name: "Bite", image: images/gallery/hapje.jpg, image_webp: images/gallery/hapje.jpg, categories: ["bites"], content: "", link: ""}
+    - {name: "Bacon bite", image: images/gallery/spek_hapje.jpg, image_webp: images/gallery/spek_hapje.jpg, categories: ["bites"], content: "", link: ""}
+    - {name: "Pepper sauce", image: images/gallery/pepper.jpg, image_webp: images/gallery/pepper.jpg, categories: ["sauces"], content: "", link: ""}
+    - {name: "Sauce", image: images/gallery/saus.jpg, image_webp: images/gallery/saus.jpg, categories: ["sauces"], content: "", link: ""}
+    - {name: "Sauce", image: images/gallery/saus2.jpg, image_webp: images/gallery/saus2.jpg, categories: ["sauces"], content: "", link: ""}

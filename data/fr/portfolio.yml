@@ -1,76 +1,24 @@
-#################################### portfolio ###############################
 portfolio:
   enable : true
-  title : "Nos Réalisations"
+  title : "Nos plats"
   portfolio_item :
-    # portfolio item loop
-    - name : "Festival Pulled Pork"
-      image : images/portfolio/portfolio-1.jpg
-      image_webp : images/portfolio/portfolio-1.webp
-      categories : ["bbq", "events"]
-      content : "Une journée de fumée lente et de pulled pork parfait pour des centaines de festivaliers."
-      link : ""
-
-    # portfolio item loop
-    - name : "Événement d''Entreprise"
-      image : images/portfolio/portfolio-2.jpg
-      image_webp : images/portfolio/portfolio-2.webp
-      categories : ["catering", "events"]
-      content : "Catering BBQ professionnel pour un grand événement d''entreprise avec 300 invités."
-      link : ""
-
-    # portfolio item loop
-    - name : "Catering Mariage"
-      image : images/portfolio/portfolio-3.jpg
-      image_webp : images/portfolio/portfolio-3.webp
-      categories : ["catering"]
-      content : "BBQ inoubliable lors de la réception de mariage — remorque fumoir comme pièce maîtresse."
-      link : ""
-
-    # portfolio item loop
-    - name : "Journée Brisket"
-      image : images/portfolio/portfolio-4.jpg
-      image_webp : images/portfolio/portfolio-4.webp
-      categories : ["bbq", "smoker"]
-      content : "Brisket traditionnel style Texas, fumé 14 heures jusqu''à une tendreté parfaite."
-      link : ""
-
-    # portfolio item loop
-    - name : "Ribs & Beer Event"
-      image : images/portfolio/portfolio-5.jpg
-      image_webp : images/portfolio/portfolio-5.webp
-      categories : ["bbq", "events"]
-      content : "Spare ribs associées à des bières artisanales locales — une soirée inoubliable."
-      link : ""
-
-    # portfolio item loop
-    - name : "BBQ sur Site"
-      image : images/portfolio/portfolio-6.jpg
-      image_webp : images/portfolio/portfolio-6.webp
-      categories : ["catering", "smoker"]
-      content : "Nous amenons la remorque fumoir à votre lieu pour une expérience BBQ unique."
-      link : ""
-
-    # portfolio item loop
-    - name : "Remorque Fumoir"
-      image : images/portfolio/portfolio-7.jpg
-      image_webp : images/portfolio/portfolio-7.webp
-      categories : ["smoker"]
-      content : "Notre remorque fumoir professionnelle — le coeur de chaque catering BBQ."
-      link : ""
-
-    # portfolio item loop
-    - name : "Street Food Market"
-      image : images/portfolio/portfolio-8.jpg
-      image_webp : images/portfolio/portfolio-8.webp
-      categories : ["bbq", "events"]
-      content : "Traiteur Benny au marché street food avec une large offre BBQ."
-      link : ""
-
-    # portfolio item loop
-    - name : "Fête Privée"
-      image : images/portfolio/portfolio-2.jpg
-      image_webp : images/portfolio/portfolio-2.webp
-      categories : ["catering", "events"]
-      content : "Fête privée avec un menu BBQ exclusif élaboré sur mesure pour les invités."
-      link : ""
+    - {name: "Côte de bœuf", image: images/gallery/big_boss.jpg, image_webp: images/gallery/big_boss.jpg, categories: ["viande"], content: "Directement du feu.", link: ""}
+    - {name: "Viande fumée", image: images/gallery/steakbbq.jpg, image_webp: images/gallery/steakbbq.jpg, categories: ["viande"], content: "Cuite lentement au fumoir.", link: ""}
+    - {name: "Pulled pork", image: images/gallery/pulled_pork.jpg, image_webp: images/gallery/pulled_pork.jpg, categories: ["viande"], content: "Tendre et plein de saveur fumée.", link: ""}
+    - {name: "Viande au thym", image: images/gallery/vlees_thijm.jpg, image_webp: images/gallery/vlees_thijm.jpg, categories: ["viande"], content: "", link: ""}
+    - {name: "Viande au thym", image: images/gallery/vlees_thijm2.jpg, image_webp: images/gallery/vlees_thijm2.jpg, categories: ["viande"], content: "", link: ""}
+    - {name: "Viande au thym", image: images/gallery/vlees_thijm3.jpg, image_webp: images/gallery/vlees_thijm3.jpg, categories: ["viande"], content: "", link: ""}
+    - {name: "Viande au thym", image: images/gallery/vlees_thijm4.jpg, image_webp: images/gallery/vlees_thijm4.jpg, categories: ["viande"], content: "", link: ""}
+    - {name: "Viande", image: images/gallery/meat.jpg, image_webp: images/gallery/meat.jpg, categories: ["viande"], content: "", link: ""}
+    - {name: "Lard", image: images/gallery/spek.jpg, image_webp: images/gallery/spek.jpg, categories: ["viande"], content: "", link: ""}
+    - {name: "Lard", image: images/gallery/spek2.jpg, image_webp: images/gallery/spek2.jpg, categories: ["viande"], content: "", link: ""}
+    - {name: "Saumon fumé", image: images/gallery/zalm.jpg, image_webp: images/gallery/zalm.jpg, categories: ["saumon"], content: "", link: ""}
+    - {name: "Saumon fumé", image: images/gallery/zalm_closeup.jpg, image_webp: images/gallery/zalm_closeup.jpg, categories: ["saumon"], content: "", link: ""}
+    - {name: "Plateau de saumon", image: images/gallery/zalm_plateau.jpg, image_webp: images/gallery/zalm_plateau.jpg, categories: ["saumon"], content: "", link: ""}
+    - {name: "Plateau de saumon", image: images/gallery/zalm_plateau_close.jpg, image_webp: images/gallery/zalm_plateau_close.jpg, categories: ["saumon"], content: "", link: ""}
+    - {name: "Marinade du saumon", image: images/gallery/zalm_zout_marineren.jpg, image_webp: images/gallery/zalm_zout_marineren.jpg, categories: ["saumon"], content: "", link: ""}
+    - {name: "Bouchée", image: images/gallery/hapje.jpg, image_webp: images/gallery/hapje.jpg, categories: ["bouchées"], content: "", link: ""}
+    - {name: "Bouchée au lard", image: images/gallery/spek_hapje.jpg, image_webp: images/gallery/spek_hapje.jpg, categories: ["bouchées"], content: "", link: ""}
+    - {name: "Sauce au poivre", image: images/gallery/pepper.jpg, image_webp: images/gallery/pepper.jpg, categories: ["sauces"], content: "", link: ""}
+    - {name: "Sauce", image: images/gallery/saus.jpg, image_webp: images/gallery/saus.jpg, categories: ["sauces"], content: "", link: ""}
+    - {name: "Sauce", image: images/gallery/saus2.jpg, image_webp: images/gallery/saus2.jpg, categories: ["sauces"], content: "", link: ""}

@@ -1,6 +1,6 @@
 ############################### team ############################
 team:
-  enable : true
+  enable : false
   title : "Notre Équipe"
   team_member :
     # team member loop

@@ -1,15 +1,38 @@
-##################################### pricing ##############################
 pricing:
-  enable : false
+  enable : true
   title : "Our Packages"
+  quote_label : "Request a quote"
+  note : "Every BBQ has a **fixed cost of €500** (smoker start-up + the chef's hours), plus **€0.90 per km** transport. Extra staff: €35 per person from 20 people. [More details](#practical)"
   pricing_table :
-    # pricing table loop
-    - name : "On Request"
-      price : ""
-      unit : ""
-      services:
-        - Custom quote
-        - Contact us for more information
-      button:
-        label : "Contact Us"
-        link : "#contact"
+    - name : "Welcome bites"
+      price : "€15"
+      unit : "per person"
+      services: ["With the aperitif", "Spanish and Italian cured meats", "Dips, bread rolls and crackers", "Served as a sharing concept"]
+    - name : "Apero experience"
+      price : "€3 – €6"
+      unit : "per piece"
+      services: ["More exclusive, tailored bites", "On request"]
+    - name : "Party and friends"
+      price : "€6"
+      unit : "per piece"
+      services: ["For parties, birthdays, weddings, ...", "Smash burger or pulled pork burger, hand-held"]
+    - name : "Easy"
+      price : "from €40"
+      unit : "per person"
+      services: ["Buffet, from 20 to 50 people or more", "At least 3 cuts of meat, carved to order at the smoker", "Cold vegetable buffet", "Potato salad, bread and sauces", "Mushroom, pepper and béarnaise sauce"]
+    - name : "Culinary bites"
+      price : "from €30"
+      unit : "per person"
+      services: ["Walking dinner from 20 people", "Smaller and bigger bites brought by our staff", "Mix and match your perfect menu"]
+    - name : "Sweet"
+      price : "€14.50"
+      unit : "per person"
+      services: ["Dessert buffet"]
+    - name : "Say cheese"
+      price : "€13"
+      unit : "per person"
+      services: ["Cheese buffet with bread and jam"]
+    - name : "Sweet corner"
+      price : "€7"
+      unit : "per person"
+      services: ["A sweet finish"]

@@ -1,27 +1,11 @@
-############################# feature ###################################
 feature:
   enable : true
-  image : images/about/about-business-man.jpg
-  image_webp : images/about/about-business-man.webp
-  title : "Traiteur Benny — Votre Spécialiste BBQ"
-  content : "Nous apportons l''expérience authentique du Low & Slow BBQ directement à votre événement. Avec notre remorque fumoir, nous assurons des moments de catering inoubliables pour tous les groupes."
+  image : images/gallery/pulled_pork.jpg
+  image_webp : images/gallery/pulled_pork.jpg
+  title : "Bienvenue chez Eldrs !"
+  content : "Nous sommes **Lindsey Pynnebrouck** et **Benny Dechamps**. Ensemble, nous avons plus de 25 ans d'expérience dans l'horeca : Benny en brasseries, salles de fête et restaurants étoilés, Lindsey pendant des années dans une belle salle de fête. Aujourd'hui, nous réunissons notre savoir-faire et notre passion dans notre propre histoire : un concept où nous sommes plus proches des gens et où convivialité, goût et plaisir sont au centre. *Nous nous occupons du feu, vous de la compagnie !*"
   feature_item :
-      # feature item loop
-    - title : "Fumé Low & Slow"
-      icon : ti-time # themify icon pack : https://themify.me/themify-icons
-      content : "Notre viande est fumée pendant des heures à basse température pour une saveur parfaite et juteuse."
-
-      # feature item loop
-    - title : "Remorque Fumoir sur Place"
-      icon : ti-car # themify icon pack : https://themify.me/themify-icons
-      content : "Nous amenons notre remorque fumoir professionnelle à votre lieu, partout en Belgique."
-
-      # feature item loop
-    - title : "Qualité Artisanale"
-      icon : ti-crown # themify icon pack : https://themify.me/themify-icons
-      content : "Uniquement les meilleurs ingrédients, soigneusement préparés avec passion pour la vraie tradition BBQ."
-
-      # feature item loop
-    - title : "Catering Sur Mesure"
-      icon : ti-settings # themify icon pack : https://themify.me/themify-icons
-      content : "Des rassemblements intimes aux grands événements d''entreprise — nous adaptons le menu à vos souhaits."
+    - {title: "Fumoir au feu de bois", icon: ti-fire, content: "Saveurs authentiques et qualité, avec le temps dont la viande a besoin."}
+    - {title: "Dès 10 personnes", icon: ti-user, content: "Des petits groupes aux fêtes de 50 personnes et plus."}
+    - {title: "Pour chaque occasion", icon: ti-gift, content: "Fête d'école, club de hockey, communion, fête de famille ou événement privé."}
+    - {title: "Sur mesure", icon: ti-settings, content: "Ensemble, nous voyons ce qui correspond le mieux à vos souhaits."}

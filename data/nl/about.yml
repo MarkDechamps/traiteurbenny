@@ -1,16 +1,15 @@
-############################# About ###################################
 about:
   enable : true
   title : Over Ons
   about_item :
   - icon : ti-fire
-    title : Ambacht & Passie
-    content : "Traiteur Benny is gespecialiseerd in Low & Slow BBQ. Met onze smoker-trailer bereiden we authentieke Pulled Pork, Brisket en Ribs rechtstreeks op locatie."
+    title : Vuur & Rook
+    content : "Eldrs is een BBQ- en cateringconcept met vuur en rook als rode draad. De naam komt van het Noorse *eldr*, dat “vuur” betekent."
 
-  - icon : ti-truck
-    title : BBQ op Locatie
-    content : "Onze smoker-trailer komt naar jouw feest, bedrijfsevenement of festival. Van klein tot groot — wij regelen alles van A tot Z."
+  - icon : ti-timer
+    title : Low & Slow
+    content : "Onze smoker vraagt tijd en geduld. Het vlees garen we langzaam, zodat het de diepe rooksmaak volledig opneemt. Soms even wachten, vooral genieten."
 
-  - icon : ti-heart
-    title : Echte Smaak
-    content : "Geen compromissen: enkel de beste cuts, houtgerookt op lage temperatuur gedurende uren. Het resultaat? Sappig vlees dat van het bot valt."
+  - icon : ti-wallet
+    title : Voor ieder budget
+    content : "Van een eenvoudige en betaalbare formule tot een uitgebreid BBQ-arrangement: alles is bespreekbaar."

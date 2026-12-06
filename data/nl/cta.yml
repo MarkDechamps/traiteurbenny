@@ -1,11 +1,10 @@
-############################# call to action ##############################
 cta:
   enable : true
-  bg_image : "images/backgrounds/bg-white-wall.jpg"
-  bg_image_webp : "images/backgrounds/bg-white-wall.webp"
-  title : "Klaar om te smullen?"
-  content : "Contacteer ons voor een vrijblijvende offerte. Wij zorgen voor een onvergetelijke BBQ-beleving op jouw evenement."
+  bg_image : "images/gallery/steakbbq.jpg"
+  bg_image_webp : "images/gallery/steakbbq.jpg"
+  title : "Hopelijk steken we binnenkort ook voor jullie de BBQ aan!"
+  content : "Vertel ons over jullie feest en we denken graag met jullie mee. Alles is bespreekbaar."
   button:
     enable : true
-    label : "Vraag een offerte aan"
+    label : "Neem contact op"
     link : "#contact"

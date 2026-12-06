@@ -1,0 +1,17 @@
+practical:
+  enable : true
+  title : "Praktisch"
+  video : "videos/bbq_fire_burning.mp4"
+  costs_title : "Onze vaste kosten (jammer genoeg)"
+  costs :
+    - "Aankomst en opstart van de smoker, alsook de uren van de chef: **€500**"
+    - "Eventueel extra personeelskosten indien nodig, vanaf 20 personen: **€35 per persoon**"
+    - "Vervoerskosten: **€0,90 per km**, vertrekkend vanuit Klerken"
+  needs_title : "Wat dien je te voorzien?"
+  needs_intro : "Onze authentieke smoker is een essentieel onderdeel van onze BBQ-ervaring en bovendien een eyecatcher voor je gasten. We hebben wel wat ruimte nodig:"
+  needs :
+    - "De smoker is 5 m lang en 2,5 m breed"
+    - "Een oprit van 3 m breed en 3 m hoog"
+    - "Een stopcontact"
+  we_do_title : "Wij zorgen voor"
+  we_do : "Bij een smoker gaat alles wat langzamer, en dat komt de smaak van het vlees ten goede. Reken gemiddeld op 2,5 uur opstart voor de gasten aankomen, en een klein uurtje om op te ruimen."

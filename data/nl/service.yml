@@ -1,20 +1,19 @@
-################################# Service #################################
 service:
   enable : true
-  title : Onze Formules
+  title : Wat wij doen
   service_item :
-    - name : Het Broodje Pulled Pork
-      icon : ti-cup
-      content : "Sappige Pulled Pork op een zacht broodje met huisgemaakte coleslaw. Ideaal voor festivals, markten en bedrijfslunches."
-
-    - name : Catering op Maat
-      icon : ti-truck
-      content : "Wij berekenen een persoonlijk aanbod op basis van jouw aantal gasten, locatie en gewenste menu. Vraag een offerte aan."
-
-    - name : De Totaalervaring
-      icon : ti-star
-      content : "Volledig ontzorgd: smoker-trailer, bemanning, borden en bestek. Jij geniet, wij zorgen voor de rest."
-
-    - name : Brisket & Ribs
+    - name : BBQ low & slow
       icon : ti-fire
-      content : "Onze signature Beef Brisket en St. Louis Ribs — urenlang gerookt op eiken en kersen-hout tot perfectie."
+      content : "Indrukwekkende BBQ op onze houtgestookte smoker, geserveerd met passie, kwaliteit en vakmanschap."
+
+    - name : Buffet of walking dinner
+      icon : ti-layout-list-thumb
+      content : "Kies de stijl en wij zorgen voor de beleving."
+
+    - name : Menu op maat
+      icon : ti-settings
+      content : "Wil je iets anders? Wij denken graag mee en stellen een menu op maat samen dat perfect past bij jullie dag."
+
+    - name : Evenementen
+      icon : ti-calendar
+      content : "Schoolfeest, hockeyclub, communie, familiefeest of privé-evenement. Ook catering op aanvraag voor rommelmarkten, dorpsfeesten, ..."

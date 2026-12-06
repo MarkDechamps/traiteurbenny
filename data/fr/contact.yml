@@ -1,23 +1,14 @@
-############################## Contact #############################
 contact:
   enable : true
   title : Contact
-  subtitle : Contactez-nous
-  content : "Intéressé par un devis ou une question ? Remplissez le formulaire ou contactez-nous directement."
-
+  subtitle : Prenez contact
+  content : "Merci de votre visite sur notre site. Parlez-nous de votre fête et nous verrons ensemble ce qui convient le mieux. Tout est négociable !"
   contact_list:
     - icon : ti-location-pin
-      info : "Belgique"
-
-    - icon : ti-mobile
-      info : "Tél : +32 XXX XX XX XX"
-
-    - icon : ti-email
-      info : "info@traiteurbenny.be"
-
+      info : "Klerken, Belgique"
   contact_form:
-    enable : true
-    form_action : "https://formspree.io/f/YOUR_FORM_ID"
+    enable : false
+    form_action : ""
     name : "Votre nom"
     email : "Votre e-mail"
     subject : "Sujet"

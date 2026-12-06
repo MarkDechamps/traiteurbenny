@@ -3,11 +3,11 @@
 languageName = "NL"
 languageCode = "nl-be"
 contentDir = "content/nl"
-title = "Traiteur Benny | Low & Slow BBQ"
+title = "Eldrs | BBQ & Catering met vuur en rook"
 weight = 1
 [nl.params]
 home = "Home"
-copyright = "Copyright &copy; 2024 Traiteur Benny"
+copyright = "Copyright &copy; 2026 Eldrs"
 
 
 ################################### English language #####################################
@@ -15,11 +15,11 @@ copyright = "Copyright &copy; 2024 Traiteur Benny"
 languageName = "EN"
 languageCode = "en-gb"
 contentDir = "content/en"
-title = "Catering Benny | Authentic BBQ & Smoker"
+title = "Eldrs | BBQ & Catering with fire and smoke"
 weight = 2
 [en.params]
 home = "Home"
-copyright = "Copyright &copy; 2024 Traiteur Benny"
+copyright = "Copyright &copy; 2026 Eldrs"
 
 
 ################################### French language #####################################
@@ -27,8 +27,8 @@ copyright = "Copyright &copy; 2024 Traiteur Benny"
 languageName = "FR"
 languageCode = "fr-be"
 contentDir = "content/fr"
-title = "Traiteur Benny | BBQ Authentique & Fumoir"
+title = "Eldrs | BBQ & Traiteur au feu et à la fumée"
 weight = 3
 [fr.params]
 home = "Accueil"
-copyright = "Copyright &copy; 2024 Traiteur Benny"
+copyright = "Copyright &copy; 2026 Eldrs"

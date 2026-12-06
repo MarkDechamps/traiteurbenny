@@ -1,27 +1,11 @@
-############################# feature ###################################
 feature:
   enable : true
-  image : images/about/about-business-man.jpg
-  image_webp : images/about/about-business-man.webp
-  title : "Catering Benny — Your BBQ Specialist"
-  content : "We bring the authentic Low & Slow BBQ experience straight to your event. With our smoker trailer we deliver unforgettable catering moments for groups of all sizes."
+  image : images/gallery/pulled_pork.jpg
+  image_webp : images/gallery/pulled_pork.jpg
+  title : "Welcome to Eldrs!"
+  content : "We are **Lindsey Pynnebrouck** and **Benny Dechamps**. Together we have more than 25 years of experience in hospitality: Benny in brasseries, party venues and Michelin-starred restaurants, Lindsey for years in a fine party venue. Now we bring our knowledge, experience and passion together in our own story: a concept where we stand closer to people and where conviviality, flavour and enjoyment come first. *We provide the fire, you provide the company!*"
   feature_item :
-      # feature item loop
-    - title : "Low & Slow Smoked"
-      icon : ti-time # themify icon pack : https://themify.me/themify-icons
-      content : "Our meat is smoked for hours at low temperature for a perfect, juicy flavour."
-
-      # feature item loop
-    - title : "Smoker Trailer On-Site"
-      icon : ti-car # themify icon pack : https://themify.me/themify-icons
-      content : "We bring our professional smoker trailer to your location, anywhere in Belgium."
-
-      # feature item loop
-    - title : "Artisan Quality"
-      icon : ti-crown # themify icon pack : https://themify.me/themify-icons
-      content : "Only the finest ingredients, carefully prepared with a passion for real BBQ tradition."
-
-      # feature item loop
-    - title : "Bespoke Catering"
-      icon : ti-settings # themify icon pack : https://themify.me/themify-icons
-      content : "From intimate gatherings to large corporate events — we tailor the menu to your wishes."
+    - {title: "Wood-fired smoker", icon: ti-fire, content: "Authentic flavours and quality, with the time the meat needs."}
+    - {title: "From 10 people", icon: ti-user, content: "From small groups to parties of 50 people and more."}
+    - {title: "For every occasion", icon: ti-gift, content: "School party, hockey club, communion, family party or private event."}
+    - {title: "Tailor-made", icon: ti-settings, content: "Together we look at what fits your wishes best."}

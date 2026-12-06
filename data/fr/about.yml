@@ -1,16 +1,13 @@
-############################# About ###################################
 about:
   enable : true
-  title : "À Propos"
+  title : À propos
   about_item :
   - icon : ti-fire
-    title : "Artisanat & Passion"
-    content : "Traiteur Benny est spécialisé dans le BBQ Low & Slow. Avec notre remorque fumoir, nous préparons du Pulled Pork, du Brisket et des Ribs authentiques directement sur place."
-
-  - icon : ti-truck
-    title : "BBQ Sur Place"
-    content : "Notre remorque fumoir se déplace jusqu''à votre fête, événement d''entreprise ou festival. Grand ou petit — nous gérons tout de A à Z."
-
-  - icon : ti-heart
-    title : "Vrai Goût"
-    content : "Pas de compromis : uniquement les meilleures pièces, fumées au bois à basse température pendant des heures. Le résultat ? Une viande juteuse qui fond dans la bouche."
+    title : Feu & Fumée
+    content : "Eldrs est un concept de BBQ et de traiteur dont le fil rouge est le feu et la fumée. Le nom vient du norrois *eldr*, qui signifie « feu »."
+  - icon : ti-timer
+    title : Low & Slow
+    content : "Notre fumoir demande du temps et de la patience. La viande cuit lentement et s'imprègne pleinement de la saveur profonde de la fumée."
+  - icon : ti-wallet
+    title : Pour chaque budget
+    content : "D'une formule simple et abordable à un grand arrangement BBQ : tout est négociable."

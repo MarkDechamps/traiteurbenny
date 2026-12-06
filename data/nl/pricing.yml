@@ -1,15 +1,64 @@
-##################################### pricing ##############################
 pricing:
-  enable : false
+  enable : true
   title : "Onze Formules"
+  quote_label : "Vraag een offerte"
+  note : "Elke BBQ heeft een **vaste kost van €500** (opstart smoker + uren van de chef), plus **€0,90 per km** vervoer. Extra personeel: €35 per persoon vanaf 20 personen. [Meer details](#practical)"
   pricing_table :
-    # pricing table loop
-    - name : "Op Aanvraag"
-      price : ""
-      unit : ""
+    - name : "Welcome bites"
+      price : "€15"
+      unit : "per persoon"
       services:
-        - Offerte op maat
-        - Contacteer ons voor meer info
-      button:
-        label : "Contacteer Ons"
-        link : "#contact"
+        - "Bij het aperitief"
+        - "Spaanse en Italiaanse vleeswaren"
+        - "Dipsausjes, broodjes en crackers"
+        - "Geserveerd als sharing concept"
+
+    - name : "Apero experience"
+      price : "€3 – €6"
+      unit : "per stuk"
+      services:
+        - "Exclusievere, aangepaste hapjes"
+        - "Op aanvraag"
+
+    - name : "Party and friends"
+      price : "€6"
+      unit : "per stuk"
+      services:
+        - "Voor fuiven, verjaardagen, trouw, ..."
+        - "Smash burger of pulled pork burger uit het vuistje"
+
+    - name : "Easy"
+      price : "vanaf €40"
+      unit : "per persoon"
+      services:
+        - "Buffetformule, van 20 tot 50 personen of meer"
+        - "Minimaal 3 stukken vlees, à la minute versneden aan de smoker"
+        - "Koud groentenbuffet"
+        - "Aardappelsalade, brood en sauzen"
+        - "Champignon-, peper- en bearnaisesaus"
+
+    - name : "Culinary bites"
+      price : "vanaf €30"
+      unit : "per persoon"
+      services:
+        - "Walking dinner vanaf 20 personen"
+        - "Smaller en bigger bites, gebracht door onze bediening"
+        - "Mix en match tot jouw perfecte menu"
+
+    - name : "Sweet"
+      price : "€14,50"
+      unit : "per persoon"
+      services:
+        - "Dessertbuffet"
+
+    - name : "Say cheese"
+      price : "€13"
+      unit : "per persoon"
+      services:
+        - "Kaasbuffet met brood en confituur"
+
+    - name : "Sweet corner"
+      price : "€7"
+      unit : "per persoon"
+      services:
+        - "Zoete afsluiter"

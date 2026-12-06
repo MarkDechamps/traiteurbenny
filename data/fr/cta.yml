@@ -1,11 +1,10 @@
-############################# call to action ##############################
 cta:
   enable : true
-  bg_image : "images/backgrounds/bg-white-wall.jpg"
-  bg_image_webp : "images/backgrounds/bg-white-wall.webp"
-  title : "Prêt à vous régaler?"
-  content : "Contactez-nous pour un devis sans engagement. Nous garantissons une expérience BBQ inoubliable lors de votre événement."
+  bg_image : "images/gallery/steakbbq.jpg"
+  bg_image_webp : "images/gallery/steakbbq.jpg"
+  title : "Nous espérons bientôt allumer le BBQ pour vous !"
+  content : "Parlez-nous de votre fête et nous réfléchirons volontiers avec vous. Tout est négociable."
   button:
     enable : true
-    label : "Demander un devis"
+    label : "Contactez-nous"
     link : "#contact"

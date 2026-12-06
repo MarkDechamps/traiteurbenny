@@ -1,6 +1,6 @@
 ################################# Skill ##################################
 skill:
-  enable : true
+  enable : false
   title : "Onze Vaardigheden"
   subtitle : "Wij zijn gespecialiseerd in Low & Slow BBQ en professionele cateringdiensten."
   content : "Bij Traiteur Benny draait alles om kwaliteit, geduld en passie. Van het selecteren van het beste vlees tot het perfectioneren van de rooksessie — wij zetten onze expertise in voor een onvergetelijke BBQ-beleving."

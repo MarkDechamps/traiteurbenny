@@ -1,0 +1,17 @@
+practical:
+  enable : true
+  title : "Pratique"
+  video : "videos/bbq_fire_burning.mp4"
+  costs_title : "Nos frais fixes (hélas)"
+  costs :
+    - "Arrivée et mise en route du fumoir, heures du chef comprises : **500 €**"
+    - "Éventuels frais de personnel supplémentaire, dès 20 personnes : **35 € par personne**"
+    - "Frais de déplacement : **0,90 € par km**, au départ de Klerken"
+  needs_title : "Que devez-vous prévoir ?"
+  needs_intro : "Notre fumoir authentique est un élément essentiel de notre expérience BBQ et attire tous les regards. Il nous faut toutefois un peu d'espace :"
+  needs :
+    - "Le fumoir mesure 5 m de long et 2,5 m de large"
+    - "Une allée de 3 m de large et 3 m de haut"
+    - "Une prise de courant"
+  we_do_title : "Nous nous occupons de"
+  we_do : "Avec un fumoir, tout va un peu plus lentement, ce qui profite au goût de la viande. Comptez en moyenne 2,5 heures de mise en route avant l'arrivée des invités, et environ une heure pour ranger."

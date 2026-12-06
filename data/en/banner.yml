@@ -1,12 +1,14 @@
-############################### Banner ################################
 banner:
   enable : true
-  bg_image_webp : "images/backgrounds/hero-smoker.webp"
-  bg_image : "images/backgrounds/hero-smoker.jpg"
+  bg_image_webp : "images/gallery/big_boss.jpg"
+  bg_image : "images/gallery/big_boss.jpg"
   icon : ""
-  title : "Catering Benny - Authentic BBQ & Smoker"
-  content : "Authentic Pulled Pork & Low and Slow BBQ on location. Our smoker trailer brings the flavour directly to your event."
+  title : "Eldrs — BBQ & Catering with fire and smoke"
+  content : "Impressive low & slow BBQ from our wood-fired smoker, served with passion, quality and craftsmanship."
   button:
     enable : true
     label : "Discover our packages"
-    link : "#services"
+    link : "#pricing"
+  button2:
+    label : "Request a quote"
+    link : "#contact"

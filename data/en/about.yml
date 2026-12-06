@@ -1,16 +1,13 @@
-############################# About ###################################
 about:
   enable : true
   title : About Us
   about_item :
   - icon : ti-fire
-    title : Craft & Passion
-    content : "Catering Benny specialises in Low & Slow BBQ. With our smoker trailer we prepare authentic Pulled Pork, Brisket and Ribs directly on location."
-
-  - icon : ti-truck
-    title : BBQ On Location
-    content : "Our smoker trailer comes to your party, corporate event or festival. Big or small — we handle everything from start to finish."
-
-  - icon : ti-heart
-    title : Real Flavour
-    content : "No compromises: only the best cuts, wood-smoked low and slow for hours. The result? Juicy, fall-off-the-bone meat."
+    title : Fire & Smoke
+    content : "Eldrs is a BBQ and catering concept with fire and smoke as its common thread. The name comes from the Norwegian *eldr*, meaning “fire”."
+  - icon : ti-timer
+    title : Low & Slow
+    content : "Our smoker takes time and patience. The meat cooks slowly and fully absorbs the deep smoky flavour. Sometimes a little wait, mostly enjoyment."
+  - icon : ti-wallet
+    title : For every budget
+    content : "From a simple, affordable package to an extensive BBQ arrangement: everything is negotiable."

@@ -1,6 +1,6 @@
 ################################# Default configuration ###################
 baseURL = "https://traiteurbenny.be/"
-title = "Traiteur Benny | Low & Slow BBQ"
+title = "Eldrs | BBQ & Catering met vuur en rook"
 theme = "meghna-hugo"
 defaultContentLanguage = "nl"
 defaultContentLanguageInSubdir = false
@@ -85,8 +85,8 @@ link = "plugins/google-map/map.js"
 ############################# Default Parameters ##########################
 [params]
 logo = "images/logo.png"
-description = "Authentieke Low & Slow BBQ catering op locatie in België"
-author = "Traiteur Benny"
+description = "BBQ low & slow en catering met vuur en rook, op onze houtgestookte smoker"
+author = "Eldrs"
 post_share = true
 
 # preloader

@@ -1,11 +1,10 @@
-############################# call to action ##############################
 cta:
   enable : true
-  bg_image : "images/backgrounds/bg-white-wall.jpg"
-  bg_image_webp : "images/backgrounds/bg-white-wall.webp"
-  title : "Ready to feast?"
-  content : "Contact us for a no-obligation quote. We guarantee an unforgettable BBQ experience at your event."
+  bg_image : "images/gallery/steakbbq.jpg"
+  bg_image_webp : "images/gallery/steakbbq.jpg"
+  title : "We hope to light the BBQ for you soon!"
+  content : "Tell us about your party and we'll gladly think along with you. Everything is negotiable."
   button:
     enable : true
-    label : "Request a quote"
+    label : "Get in touch"
     link : "#contact"
