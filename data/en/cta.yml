@@ -6,5 +6,5 @@ cta:
   content : "Tell us about your party and we'll gladly think along with you. Everything is negotiable."
   button:
     enable : true
-    label : "Get in touch"
+    label : "Request a quote"
     link : "#contact"

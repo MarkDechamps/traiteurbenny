@@ -1,7 +1,6 @@
 pricing:
   enable : true
   title : "Onze Formules"
-  quote_label : "Vraag een offerte"
   note : "Elke BBQ heeft een **vaste kost van €500** (opstart smoker + uren van de chef), plus **€0,90 per km** vervoer. Extra personeel: €35 per persoon vanaf 20 personen. [Meer details](#practical)"
   pricing_table :
     - name : "Welcome bites"

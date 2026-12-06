@@ -9,6 +9,3 @@ banner:
     enable : true
     label : "Découvrez nos formules"
     link : "#pricing"
-  button2:
-    label : "Demander un devis"
-    link : "#contact"

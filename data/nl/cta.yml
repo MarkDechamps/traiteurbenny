@@ -6,5 +6,5 @@ cta:
   content : "Vertel ons over jullie feest en we denken graag met jullie mee. Alles is bespreekbaar."
   button:
     enable : true
-    label : "Neem contact op"
+    label : "Vraag een offerte"
     link : "#contact"

@@ -9,6 +9,3 @@ banner:
     enable : true
     label : "Discover our packages"
     link : "#pricing"
-  button2:
-    label : "Request a quote"
-    link : "#contact"

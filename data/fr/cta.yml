@@ -6,5 +6,5 @@ cta:
   content : "Parlez-nous de votre fête et nous réfléchirons volontiers avec vous. Tout est négociable."
   button:
     enable : true
-    label : "Contactez-nous"
+    label : "Demander un devis"
     link : "#contact"

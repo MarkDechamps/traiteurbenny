@@ -1,7 +1,6 @@
 pricing:
   enable : true
   title : "Nos Formules"
-  quote_label : "Demander un devis"
   note : "Chaque BBQ comporte un **coût fixe de 500 €** (mise en route du fumoir + heures du chef), plus **0,90 € par km** de déplacement. Personnel supplémentaire : 35 € par personne dès 20 personnes. [Plus de détails](#practical)"
   pricing_table :
     - name : "Welcome bites"

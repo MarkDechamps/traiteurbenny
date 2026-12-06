@@ -1,7 +1,6 @@
 pricing:
   enable : true
   title : "Our Packages"
-  quote_label : "Request a quote"
   note : "Every BBQ has a **fixed cost of €500** (smoker start-up + the chef's hours), plus **€0.90 per km** transport. Extra staff: €35 per person from 20 people. [More details](#practical)"
   pricing_table :
     - name : "Welcome bites"
